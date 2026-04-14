@@ -13,7 +13,7 @@
 - 🔭 Software Engineer specializing in **Microservices Architecture** & **Distributed Systems**
 - 🌱 Currently building production-grade systems with **NestJS**, **TypeScript**, and **Cloud Technologies**
 - 💡 Passionate about **System Design**, **Observability**, and **Event-Driven Architecture**
-- 🎯 2024 Goals: Contribute more to Open Source & share knowledge through technical writing
+- 🎯 2026 Goals: Contribute more to Open Source & share knowledge through technical writing
 - ⚡ Fun fact: I love to draw and play guitar / drums 🎸🥁
 
 ## 🛠️ Tech Stack
